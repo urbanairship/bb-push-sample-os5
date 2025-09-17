@@ -1,3 +1,5 @@
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Furbanairship%2Fbb-push-sample-os5.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Furbanairship%2Fbb-push-sample-os5?ref=badge_shield)
+
 Urban Airship Push Client for BB OS 5+
 ======================================
 
@@ -73,3 +75,7 @@ Integrating it into your application
 - Follow the model of the code in UrbanAirshipMain for implementing
   GlobalEventListener.
 
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Furbanairship%2Fbb-push-sample-os5.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Furbanairship%2Fbb-push-sample-os5?ref=badge_large)
